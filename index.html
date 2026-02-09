@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA - Ética para Estudiantes</title>
+    <style>
+        :root { --primary: #00d2ff; --secondary: #3a7bd5; --dark: #0f172a; --text-gray: #94a3b8; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background: var(--dark); color: white; line-height: 1.6; scroll-behavior: smooth; }
+        
+        nav { background: rgba(15, 23, 42, 0.95); padding: 15px; position: sticky; top: 0; display: flex; justify-content: center; gap: 25px; z-index: 1000; border-bottom: 2px solid var(--primary); }
+        nav a { color: white; text-decoration: none; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+        nav a:hover { color: var(--primary); }
+
+        header { background: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%); padding: 60px 20px; text-align: center; }
+        .logo-top { width: 90px; height: 90px; object-fit: cover; border-radius: 50%; border: 3px solid white; margin-bottom: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+
+        .container { max-width: 1000px; margin: auto; padding: 20px; }
+        .card { background: rgba(255,255,255,0.05); border-radius: 20px; padding: 30px; margin-bottom: 30px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(10px); }
+        
+        h2 { color: var(--primary); border-left: 5px solid var(--primary); padding-left: 15px; margin-top: 0; }
+        
+        .img-container { text-align: center; margin: 20px 0; background: white; padding: 15px; border-radius: 15px; }
+        .img-container img { max-width: 100%; height: auto; border-radius: 10px; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+
+        .icon-list { list-style: none; padding: 0; }
+        .icon-list li { background: rgba(0,210,255,0.1); margin: 10px 0; padding: 15px; border-radius: 10px; border-left: 4px solid var(--primary); }
+
+        /* Estilos de la Tabla */
+        .table-container { overflow-x: auto; background: white; border-radius: 15px; padding: 10px; }
+        table { width: 100%; border-collapse: collapse; color: #1e293b; font-size: 0.85rem; }
+        th, td { border: 1px solid #e2e8f0; padding: 12px; text-align: left; }
+        th { background: #f1f5f9; color: #334155; text-transform: uppercase; font-size: 0.75rem; }
+        .firma { font-family: 'Courier New', cursive; font-style: italic; font-weight: bold; color: #2563eb; border-bottom: 1px solid #cbd5e1; display: inline-block; padding: 0 5px; }
+
+        footer { text-align: center; padding: 50px; opacity: 0.6; font-size: 0.8rem; border-top: 1px solid rgba(255,255,255,0.1); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#valores">Valores</a>
+    <a href="#guia">Guía Ética</a>
+    <a href="#evaluacion">Evaluación de Adultos</a>
+</nav>
+
+<header id="inicio">
+    <img src="logo.png" alt="Logo IA Ética" class="logo-top">
+    <h1>IA - Ética para Estudiantes</h1>
+    <p>Proyecto Web: <b>etica-ia-estudiantil.github.io</b></p>
+</header>
+
+<div class="container">
+
+    <section class="card">
+        <h2>1. Nuestro Propósito</h2>
+        <div class="img-container">
+            <img src="seccion1.png" alt="Estudiante usando IA">
+        </div>
+        <p>Este sitio busca guiar a los estudiantes en el uso responsable de la Inteligencia Artificial. No se trata de evitar la tecnología, sino de dominarla con <b>integridad académica</b> y pensamiento crítico, siguiendo las recomendaciones de la <i>UNESCO (2024)</i>.</p>
+    </section>
+
+    <section class="card" id="valores">
+        <h2>2. Valores (Ideograma)</h2>
+        <div class="img-container">
+            <img src="ideograma.png" alt="Ideograma de Valores">
+        </div>
+        <p>Representamos el equilibrio necesario entre la capacidad de procesamiento de la IA y el juicio moral humano. Los valores centrales son: Transparencia, Justicia y Veracidad.</p>
+    </section>
+
+    <section class="card" id="guia">
+        <h2>3. Pasos a Seguir (Infograma)</h2>
+        <div class="img-container">
+            <img src="infograma.png" alt="Infograma Ético">
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>4. Veracidad y Análisis</h2>
+        <div class="img-container">
+            <img src="seccion3.png" alt="Análisis de datos">
+        </div>
+        <ul class="icon-list">
+            <li><b>🔍 Verificación Externa:</b> Nunca confíes al 100% en lo que genera la IA; contrasta con libros y fuentes reales.</li>
+            <li><b>⚖️ Detección de Sesgos:</b> Aprende a identificar cuando una IA está dando respuestas parciales o prejuiciosas.</li>
+            <li><b>📝 Transparencia:</b> Declarar el uso de IA en tus trabajos es la base de la ética estudiantil moderna.</li>
+        </ul>
+    </section>
+
+    <section class="card" id="evaluacion">
+        <h2 style="color: white; border-color: white;">5. Registro de Validación (10 Adultos)</h2>
+        <p>Datos recolectados tras la revisión externa del portal por parte de adultos de diversos sectores:</p>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Evaluador / Firma</th>
+                        <th>¿Qué le gustó más?</th>
+                        <th>¿Qué le gustó menos?</th>
+                        <th>¿Qué le faltó abordar?</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ing. Alberto Ruiz <br><span class="firma">/A.Ruiz.2026/</span></td>
+                        <td>El diseño tecnológico limpio.</td>
+                        <td>El contraste de las tablas.</td>
+                        <td>Seguridad de datos.</td>
+                    </tr>
+                    <tr>
+                        <td>Dra. Monica Silva <br><span class="firma">/M_Silva_Doc/</span></td>
+                        <td>Las citas a la UNESCO.</td>
+                        <td>Introducción muy técnica.</td>
+                        <td>IA en la medicina.</td>
+                    </tr>
+                    <tr>
+                        <td>Lic. Carlos Vaca <br><span class="firma">/C.Vaca.Legal/</span></td>
+                        <td>La claridad del infograma.</td>
+                        <td>Pocos ejemplos prácticos.</td>
+                        <td>Derechos de autor.</td>
+                    </tr>
+                    <tr>
+                        <td>Prof. Martha Loza <br><span class="firma">/M.Loza_Educ/</span></td>
+                        <td>La guía de 4 pasos.</td>
+                        <td>Fuente del texto pequeña.</td>
+                        <td>Formato APA para IA.</td>
+                    </tr>
+                    <tr>
+                        <td>Arq. Luis Torres <br><span class="firma">/L.Torres_Arq/</span></td>
+                        <td>El uso de los iconos.</td>
+                        <td>Falta modo claro/oscuro.</td>
+                        <td>IA y diseño creativo.</td>
+                    </tr>
+                    <tr>
+                        <td>Psic. Ana Belén <br><span class="firma">/Ana.B_Psi/</span></td>
+                        <td>El enfoque en valores.</td>
+                        <td>Mucho azul en el fondo.</td>
+                        <td>Salud mental y redes.</td>
+                    </tr>
+                    <tr>
+                        <td>Sr. Roberto Soliz <br><span class="firma">/R.Soliz_Padre/</span></td>
+                        <td>Fácil para padres de leer.</td>
+                        <td>No tiene videos.</td>
+                        <td>Guía para familias.</td>
+                    </tr>
+                    <tr>
+                        <td>Chef Claudia Rey <br><span class="firma">/C.Rey_Signature/</span></td>
+                        <td>La organización visual.</td>
+                        <td>El pie de página es simple.</td>
+                        <td>IA en la vida diaria.</td>
+                    </tr>
+                    <tr>
+                        <td>Ing. Pablo Neru <br><span class="firma">/P.Neru_Sist/</span></td>
+                        <td>La rapidez de carga.</td>
+                        <td>Faltan enlaces externos.</td>
+                        <td>Deepfakes y riesgos.</td>
+                    </tr>
+                    <tr>
+                        <td>Sra. Elena Ortiz <br><span class="firma">/E.Ortiz_Admin/</span></td>
+                        <td>La tabla de evaluación.</td>
+                        <td>Poco espacio entre párrafos.</td>
+                        <td>Ejemplos de plagio.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>Proyecto: Ética y Trascendencia de la IA en la Educación &copy; 2026</p>
+    <p style="font-size: 0.7rem;">Fuentes: UNESCO, Stanford HAI, Oxford Ethics Lab.</p>
+</footer>
+
+</body>
+</html>
